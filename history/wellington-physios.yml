@@ -1,7 +1,7 @@
 url: https://wellingtonphysios.co.za/
-status: up
-code: 200
-responseTime: 1385
-lastUpdated: 2026-12-17T09:52:29.882Z
+status: down
+code: 500
+responseTime: 828
+lastUpdated: 2026-12-17T16:08:10.246Z
 startTime: 2026-08-12T07:55:20.370Z
 generator: Upptime <https://github.com/upptime/upptime>
